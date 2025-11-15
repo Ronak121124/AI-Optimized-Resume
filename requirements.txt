@@ -1,0 +1,5 @@
+# Packages Installed And Required For This Program
+flask
+requests
+openai
+python-docx
